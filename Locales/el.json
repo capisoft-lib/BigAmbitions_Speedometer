@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Ταχύμετρο",
+  "speedometer_options_style": "Στυλ εμφάνισης",
+  "speedometer_options_style_analog": "Αναλογικός δίσκος",
+  "speedometer_options_style_numeric": "Αριθμητικός πίνακας",
+  "speedometer_options_mph": "Χρήση μιλίων/ώρα (mph)",
+  "speedometer_options_car": "Εμφάνιση σε αυτοκίνητο (μόνο εξωτερικός χάρτης)",
+  "speedometer_options_scale": "Μέγεθος HUD (%)",
+  "speedometer_options_offset_x": "Απόσταση από δεξί άκρο",
+  "speedometer_options_offset_y": "Απόσταση από κάτω άκρο"
+}

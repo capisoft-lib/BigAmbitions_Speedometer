@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Спідометр",
+  "speedometer_options_style": "Стиль відображення",
+  "speedometer_options_style_analog": "Аналогова шкала",
+  "speedometer_options_style_numeric": "Цифрова панель",
+  "speedometer_options_mph": "Використовувати милі на годину (mph)",
+  "speedometer_options_car": "Показувати в авто (лише зовнішня карта)",
+  "speedometer_options_scale": "Розмір HUD (%)",
+  "speedometer_options_offset_x": "Зміщення від правого краю",
+  "speedometer_options_offset_y": "Зміщення від нижнього краю"
+}

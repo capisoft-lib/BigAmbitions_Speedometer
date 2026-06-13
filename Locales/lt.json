@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Spidometras",
+  "speedometer_options_style": "Rodymo stilius",
+  "speedometer_options_style_analog": "Analoginis ciferblatas",
+  "speedometer_options_style_numeric": "Skaitmeninis skydelis",
+  "speedometer_options_mph": "Naudoti mylias per valandą (mph)",
+  "speedometer_options_car": "Rodyti automobilyje (tik lauko žemėlapis)",
+  "speedometer_options_scale": "HUD dydis (%)",
+  "speedometer_options_offset_x": "Poslinkis nuo dešinio krašto",
+  "speedometer_options_offset_y": "Poslinkis nuo apatinio krašto"
+}

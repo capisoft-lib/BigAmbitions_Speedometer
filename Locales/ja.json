@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "スピードメーター",
+  "speedometer_options_style": "表示スタイル",
+  "speedometer_options_style_analog": "アナログメーター",
+  "speedometer_options_style_numeric": "デジタル表示",
+  "speedometer_options_mph": "マイル/時 (mph) を使用",
+  "speedometer_options_car": "車で表示（屋外マップのみ）",
+  "speedometer_options_scale": "HUDサイズ (%)",
+  "speedometer_options_offset_x": "右端からのオフセット",
+  "speedometer_options_offset_y": "下端からのオフセット"
+}

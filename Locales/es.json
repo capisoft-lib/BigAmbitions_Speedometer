@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Velocímetro",
+  "speedometer_options_style": "Estilo de visualización",
+  "speedometer_options_style_analog": "Dial analógico",
+  "speedometer_options_style_numeric": "Panel numérico",
+  "speedometer_options_mph": "Usar millas por hora (mph)",
+  "speedometer_options_car": "Mostrar en coche (solo mapa exterior)",
+  "speedometer_options_scale": "Tamaño del HUD (%)",
+  "speedometer_options_offset_x": "Desplazamiento desde el borde derecho",
+  "speedometer_options_offset_y": "Desplazamiento desde el borde inferior"
+}

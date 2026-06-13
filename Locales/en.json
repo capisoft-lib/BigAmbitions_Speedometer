@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Speedometer",
+  "speedometer_options_style": "Display style",
+  "speedometer_options_style_analog": "Analog dial",
+  "speedometer_options_style_numeric": "Numeric panel",
+  "speedometer_options_mph": "Use miles per hour (mph)",
+  "speedometer_options_car": "Show in car (outdoor map only)",
+  "speedometer_options_scale": "HUD size (%)",
+  "speedometer_options_offset_x": "Offset from right edge",
+  "speedometer_options_offset_y": "Offset from bottom edge"
+}

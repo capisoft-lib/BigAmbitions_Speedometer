@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "속도계",
+  "speedometer_options_style": "표시 스타일",
+  "speedometer_options_style_analog": "아날로그 다이얼",
+  "speedometer_options_style_numeric": "숫자 패널",
+  "speedometer_options_mph": "mph(마일/시) 사용",
+  "speedometer_options_car": "차량에서 표시 (야외 지도만)",
+  "speedometer_options_scale": "HUD 크기 (%)",
+  "speedometer_options_offset_x": "오른쪽 가장자리 오프셋",
+  "speedometer_options_offset_y": "아래쪽 가장자리 오프셋"
+}

@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Prędkościomierz",
+  "speedometer_options_style": "Styl wyświetlania",
+  "speedometer_options_style_analog": "Tarcza analogowa",
+  "speedometer_options_style_numeric": "Panel numeryczny",
+  "speedometer_options_mph": "Używaj mil na godzinę (mph)",
+  "speedometer_options_car": "Pokazuj w samochodzie (tylko mapa zewnętrzna)",
+  "speedometer_options_scale": "Rozmiar HUD (%)",
+  "speedometer_options_offset_x": "Odsunięcie od prawej krawędzi",
+  "speedometer_options_offset_y": "Odsunięcie od dolnej krawędzi"
+}

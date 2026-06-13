@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Snelheidsmeter",
+  "speedometer_options_style": "Weergavestijl",
+  "speedometer_options_style_analog": "Analoge wijzerplaat",
+  "speedometer_options_style_numeric": "Numeriek paneel",
+  "speedometer_options_mph": "Mijlen per uur (mph) gebruiken",
+  "speedometer_options_car": "Tonen in auto (alleen buitenkaart)",
+  "speedometer_options_scale": "HUD-grootte (%)",
+  "speedometer_options_offset_x": "Afstand vanaf rechterrand",
+  "speedometer_options_offset_y": "Afstand vanaf onderrand"
+}

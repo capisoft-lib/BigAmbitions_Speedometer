@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Speedometer",
+  "speedometer_options_style": "Visningsstil",
+  "speedometer_options_style_analog": "Analog urskive",
+  "speedometer_options_style_numeric": "Numerisk panel",
+  "speedometer_options_mph": "Brug miles i timen (mph)",
+  "speedometer_options_car": "Vis i bil (kun udendørs kort)",
+  "speedometer_options_scale": "HUD-størrelse (%)",
+  "speedometer_options_offset_x": "Afstand fra højre kant",
+  "speedometer_options_offset_y": "Afstand fra bundkant"
+}

@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Compteur de vitesse",
+  "speedometer_options_style": "Style d'affichage",
+  "speedometer_options_style_analog": "Cadran analogique",
+  "speedometer_options_style_numeric": "Panneau numérique",
+  "speedometer_options_mph": "Afficher en miles par heure (mph)",
+  "speedometer_options_car": "Afficher en voiture (carte extérieure)",
+  "speedometer_options_scale": "Taille du HUD (%)",
+  "speedometer_options_offset_x": "Décalage depuis la droite",
+  "speedometer_options_offset_y": "Décalage depuis le bas"
+}

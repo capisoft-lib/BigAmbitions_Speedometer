@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Hız göstergesi",
+  "speedometer_options_style": "Görüntüleme stili",
+  "speedometer_options_style_analog": "Analog kadran",
+  "speedometer_options_style_numeric": "Sayısal panel",
+  "speedometer_options_mph": "Mil/saat (mph) kullan",
+  "speedometer_options_car": "Arabada göster (yalnızca dış harita)",
+  "speedometer_options_scale": "HUD boyutu (%)",
+  "speedometer_options_offset_x": "Sağ kenardan uzaklık",
+  "speedometer_options_offset_y": "Alt kenardan uzaklık"
+}

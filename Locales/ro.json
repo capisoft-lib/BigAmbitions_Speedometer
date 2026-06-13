@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Vitezometru",
+  "speedometer_options_style": "Stil de afișare",
+  "speedometer_options_style_analog": "Cadran analogic",
+  "speedometer_options_style_numeric": "Panou numeric",
+  "speedometer_options_mph": "Folosește mile pe oră (mph)",
+  "speedometer_options_car": "Afișează în mașină (doar harta exterioară)",
+  "speedometer_options_scale": "Dimensiune HUD (%)",
+  "speedometer_options_offset_x": "Decalaj de la marginea dreaptă",
+  "speedometer_options_offset_y": "Decalaj de la marginea de jos"
+}

@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Sebességmérő",
+  "speedometer_options_style": "Megjelenítési stílus",
+  "speedometer_options_style_analog": "Analóg számlap",
+  "speedometer_options_style_numeric": "Numerikus panel",
+  "speedometer_options_mph": "Mérföld/óra (mph) használata",
+  "speedometer_options_car": "Megjelenítés autóban (csak kültéri térkép)",
+  "speedometer_options_scale": "HUD méret (%)",
+  "speedometer_options_offset_x": "Eltolás a jobb széltől",
+  "speedometer_options_offset_y": "Eltolás az alsó széltől"
+}

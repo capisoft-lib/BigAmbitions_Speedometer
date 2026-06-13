@@ -1,0 +1,9 @@
+{
+  "display_style": "analog",
+  "use_mph": false,
+  "hud_scale": 1.0,
+  "offset_x": 400,
+  "offset_y": 36,
+  "smoothing": 8.0,
+  "show_in_car": true
+}

@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Nopeusmittari",
+  "speedometer_options_style": "Näyttötyyli",
+  "speedometer_options_style_analog": "Analoginen mittari",
+  "speedometer_options_style_numeric": "Numeronäyttö",
+  "speedometer_options_mph": "Käytä mailia tunnissa (mph)",
+  "speedometer_options_car": "Näytä autossa (vain ulkokartta)",
+  "speedometer_options_scale": "HUD-koko (%)",
+  "speedometer_options_offset_x": "Siirtymä oikeasta reunasta",
+  "speedometer_options_offset_y": "Siirtymä alareunasta"
+}

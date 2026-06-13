@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "车速表",
+  "speedometer_options_style": "显示样式",
+  "speedometer_options_style_analog": "模拟表盘",
+  "speedometer_options_style_numeric": "数字面板",
+  "speedometer_options_mph": "使用英里/小时 (mph)",
+  "speedometer_options_car": "在车内显示（仅室外地图）",
+  "speedometer_options_scale": "HUD 大小 (%)",
+  "speedometer_options_offset_x": "距右边缘偏移",
+  "speedometer_options_offset_y": "距底边缘偏移"
+}

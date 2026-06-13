@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Tachometr",
+  "speedometer_options_style": "Styl zobrazení",
+  "speedometer_options_style_analog": "Analogový ciferník",
+  "speedometer_options_style_numeric": "Číselný panel",
+  "speedometer_options_mph": "Používat míle za hodinu (mph)",
+  "speedometer_options_car": "Zobrazit v autě (pouze venkovní mapa)",
+  "speedometer_options_scale": "Velikost HUD (%)",
+  "speedometer_options_offset_x": "Odsazení od pravého okraje",
+  "speedometer_options_offset_y": "Odsazení od spodního okraje"
+}

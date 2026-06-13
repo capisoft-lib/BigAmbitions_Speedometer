@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Tachometer",
+  "speedometer_options_style": "Anzeigestil",
+  "speedometer_options_style_analog": "Analoges Zifferblatt",
+  "speedometer_options_style_numeric": "Digitale Anzeige",
+  "speedometer_options_mph": "Meilen pro Stunde (mph) verwenden",
+  "speedometer_options_car": "Im Auto anzeigen (nur Außenkarte)",
+  "speedometer_options_scale": "HUD-Größe (%)",
+  "speedometer_options_offset_x": "Abstand vom rechten Rand",
+  "speedometer_options_offset_y": "Abstand vom unteren Rand"
+}

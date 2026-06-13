@@ -1,0 +1,11 @@
+{
+  "speedometer_options_header": "Tachimetro",
+  "speedometer_options_style": "Stile di visualizzazione",
+  "speedometer_options_style_analog": "Quadrante analogico",
+  "speedometer_options_style_numeric": "Pannello numerico",
+  "speedometer_options_mph": "Usa miglia all'ora (mph)",
+  "speedometer_options_car": "Mostra in auto (solo mappa esterna)",
+  "speedometer_options_scale": "Dimensione HUD (%)",
+  "speedometer_options_offset_x": "Offset dal bordo destro",
+  "speedometer_options_offset_y": "Offset dal bordo inferiore"
+}
