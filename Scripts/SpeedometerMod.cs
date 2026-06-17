@@ -23,8 +23,15 @@ namespace Speedometer
                 " | required_mod=LIB_BaPlayerLocation");
 
             SpeedometerConfig.Initialize(context);
+            VehicleMileageStore.Initialize();
             SpeedometerState.Reset();
+            VehiclePowertrainState.Reset();
             AnalogSpeedometerHud.EnsureCreated();
+            AnalogTachometerHud.EnsureCreated();
+            AnalogHudStripBackground.EnsureCreated();
+            CornerGaugeHud.EnsureCreated();
+            EngineWarningHud.EnsureCreated();
+            MileageHud.EnsureCreated();
             NumericSpeedometerHud.EnsureCreated();
 
             _locationSubscription = PlayerLocationSubscriber.SubscribeWhenActive(OnPlayerLocationChanged);
@@ -49,7 +56,18 @@ namespace Speedometer
             }
 
             AnalogSpeedometerHud.Destroy();
+            AnalogTachometerHud.Destroy();
+            AnalogHudStripBackground.Destroy();
+            CornerGaugeHud.Destroy();
+            EngineWarningHud.Destroy();
+            MileageHud.Destroy();
             NumericSpeedometerHud.Destroy();
+            VehicleMileageTracker.ResetSession();
+            VehicleMileageStore.Shutdown();
+            ManualTransmissionController.Reset();
+            VehicleFuelState.Reset();
+            VehicleConditionState.Reset();
+            VehiclePowertrainState.Reset();
             SpeedometerState.Reset();
             SpeedometerConfig.Shutdown();
 

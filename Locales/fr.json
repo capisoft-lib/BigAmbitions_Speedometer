@@ -7,5 +7,10 @@
   "speedometer_options_car": "Afficher en voiture (carte extérieure)",
   "speedometer_options_scale": "Taille du HUD (%)",
   "speedometer_options_offset_x": "Décalage depuis la droite",
-  "speedometer_options_offset_y": "Décalage depuis le bas"
+  "speedometer_options_offset_y": "Décalage depuis le bas",
+  "speedometer_options_tachometer": "Afficher le compte-tours (cadran RPM, gauche)",
+  "speedometer_options_vehicle_wear": "Usure véhicule (1 % de dégâts par km)",
+  "speedometer_options_offset_left_x": "Décalage depuis la gauche",
+  "speedometer_options_manual_shifting": "Passage manuel des vitesses",
+  "speedometer_options_blocking_gear": "Vitesses bloquantes (maintenir la sélection)"
 }

@@ -7,5 +7,9 @@
   "speedometer_options_car": "Tonen in auto (alleen buitenkaart)",
   "speedometer_options_scale": "HUD-grootte (%)",
   "speedometer_options_offset_x": "Afstand vanaf rechterrand",
-  "speedometer_options_offset_y": "Afstand vanaf onderrand"
+  "speedometer_options_offset_y": "Afstand vanaf onderrand",
+  "speedometer_options_tachometer": "Show tachometer (RPM dial, left)",
+  "speedometer_options_offset_left_x": "Offset from left edge",
+  "speedometer_options_manual_shifting": "Manual shifting",
+  "speedometer_options_blocking_gear": "Blocking gear (hold to keep gear)"
 }

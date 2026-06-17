@@ -7,5 +7,9 @@
   "speedometer_options_car": "Mostra in auto (solo mappa esterna)",
   "speedometer_options_scale": "Dimensione HUD (%)",
   "speedometer_options_offset_x": "Offset dal bordo destro",
-  "speedometer_options_offset_y": "Offset dal bordo inferiore"
+  "speedometer_options_offset_y": "Offset dal bordo inferiore",
+  "speedometer_options_tachometer": "Mostra contagiri (quadrante RPM, sinistra)",
+  "speedometer_options_offset_left_x": "Offset dal bordo sinistro",
+  "speedometer_options_manual_shifting": "Cambio manuale",
+  "speedometer_options_blocking_gear": "Marcia bloccante (tenere premuto)"
 }

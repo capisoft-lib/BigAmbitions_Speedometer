@@ -1,0 +1,8 @@
+- **Analog instrument cluster** — speed dial, tachometer (RPM), fuel gauge, engine check-light, and mileage readouts on a shared HUD strip
+- **Numeric panel mode** — compact green-on-dark speed readout with layout sliders (size and screen offset)
+- **Menu visibility** — analog HUD hidden in menus; numeric mode shows a live preview on **ESC → Options → Mods**
+- **Vehicle wear** — optional **1% engine damage per km driven** (on by default); mileage tracked per vehicle per save
+- **Mileage HUD** — total and trip odometer (`000.0 km`); press **R** to reset trip
+- **Engine warning** — check-light icon blinks red when engine health is **≤30%**
+- **Mod options fix** — player settings stored in vanilla PlayerPrefs; optional `speedometer_config.json` is for **smoothing** only
+- **Auto dial max** — analog scale still follows your current car's top speed (from 0.11.1)

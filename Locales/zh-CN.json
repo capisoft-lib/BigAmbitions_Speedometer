@@ -7,5 +7,9 @@
   "speedometer_options_car": "在车内显示（仅室外地图）",
   "speedometer_options_scale": "HUD 大小 (%)",
   "speedometer_options_offset_x": "距右边缘偏移",
-  "speedometer_options_offset_y": "距底边缘偏移"
+  "speedometer_options_offset_y": "距底边缘偏移",
+  "speedometer_options_tachometer": "Show tachometer (RPM dial, left)",
+  "speedometer_options_offset_left_x": "Offset from left edge",
+  "speedometer_options_manual_shifting": "Manual shifting",
+  "speedometer_options_blocking_gear": "Blocking gear (hold to keep gear)"
 }

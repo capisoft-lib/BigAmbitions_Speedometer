@@ -9,7 +9,17 @@ namespace Speedometer
 
         internal static Sprite CreateBezelSprite()
         {
-            var tex = new Texture2D(Width, Height, TextureFormat.RGBA32, false);
+            return CreateFrameSprite(Width, Height, 10f, 8f);
+        }
+
+        internal static Sprite CreateMileageFrameSprite()
+        {
+            return CreateFrameSprite(120, 22, 6f, 5f);
+        }
+
+        private static Sprite CreateFrameSprite(int width, int height, float outerRadius, float innerRadius)
+        {
+            var tex = new Texture2D(width, height, TextureFormat.RGBA32, false);
             tex.wrapMode = TextureWrapMode.Clamp;
             tex.filterMode = FilterMode.Bilinear;
             Clear(tex, new Color(0f, 0f, 0f, 0f));
@@ -18,12 +28,12 @@ namespace Speedometer
             var inner = new Color(0.04f, 0.05f, 0.07f, 0.98f);
             var highlight = new Color(0.45f, 0.48f, 0.52f, 0.35f);
 
-            FillRoundedRect(tex, 0f, 0f, Width - 1f, Height - 1f, 10f, bezel);
-            FillRoundedRect(tex, 3f, 3f, Width - 4f, Height - 4f, 8f, inner);
-            DrawHorizontalLine(tex, 4, Width - 5, 5, highlight);
+            FillRoundedRect(tex, 0f, 0f, width - 1f, height - 1f, outerRadius, bezel);
+            FillRoundedRect(tex, 2f, 2f, width - 3f, height - 3f, innerRadius, inner);
+            DrawHorizontalLine(tex, 3, width - 4, 3, highlight);
 
             tex.Apply();
-            return Sprite.Create(tex, new Rect(0, 0, Width, Height), new Vector2(0.5f, 0.5f), 100f);
+            return Sprite.Create(tex, new Rect(0, 0, width, height), new Vector2(0.5f, 0.5f), 100f);
         }
 
         private static void Clear(Texture2D tex, Color color)

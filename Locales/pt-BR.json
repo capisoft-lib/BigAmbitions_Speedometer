@@ -7,5 +7,9 @@
   "speedometer_options_car": "Mostrar no carro (apenas mapa externo)",
   "speedometer_options_scale": "Tamanho do HUD (%)",
   "speedometer_options_offset_x": "Deslocamento da borda direita",
-  "speedometer_options_offset_y": "Deslocamento da borda inferior"
+  "speedometer_options_offset_y": "Deslocamento da borda inferior",
+  "speedometer_options_tachometer": "Mostrar tacômetro (mostrador RPM, esquerda)",
+  "speedometer_options_offset_left_x": "Deslocamento da borda esquerda",
+  "speedometer_options_manual_shifting": "Câmbio manual",
+  "speedometer_options_blocking_gear": "Marcha bloqueante (manter seleção)"
 }

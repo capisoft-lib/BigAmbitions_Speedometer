@@ -1,9 +1,18 @@
+using BlueprintsUI;
+using Helpers;
+using PlayerActivity;
+using Scenes.MainMenu;
+using UI;
+using UI.InteriorDesigner;
 using UI.MiniMenu;
+using UI.Purchase;
+using UI.PurchaseVehicle;
 using UI.Smartphone;
+using UI.Smartphone.Apps.Feedback;
 
 namespace Speedometer
 {
-    /// <summary>Same visibility rules as VoogleRoute — outdoor map gameplay, no menu overlays.</summary>
+    /// <summary>Gameplay and menu visibility rules for the speedometer HUD.</summary>
     internal static class GameState
     {
         internal static bool IsPlayable() => IsWorldReady();
@@ -16,7 +25,7 @@ namespace Speedometer
             if (IsInsideInterior())
                 return false;
 
-            if (IsOverlayBlockingNavigation())
+            if (IsMenuOrOverlayOpen())
                 return false;
 
             return true;
@@ -24,7 +33,35 @@ namespace Speedometer
 
         internal static bool ShouldShowSpeedometerHud() => ShouldRunNavigationSystems();
 
-        internal static bool IsOverlayBlockingNavigation()
+        /// <summary>Options &gt; Mods tab open (in-game ESC options or main menu).</summary>
+        internal static bool IsModOptionsTabOpen()
+        {
+            try
+            {
+                if (!Options.IsVisible)
+                    return false;
+
+                if (!InstanceBehavior<UIs>.IsInitialized)
+                    return false;
+
+                var options = InstanceBehavior<UIs>.Instance?.options;
+                if (options == null || !options.gameObject.activeInHierarchy)
+                    return false;
+
+                var views = options.transform.Find("Views");
+                if (views == null)
+                    return false;
+
+                var modsView = views.Find("Mods");
+                return modsView != null && modsView.gameObject.activeSelf;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        internal static bool IsMenuOrOverlayOpen()
         {
             try
             {
@@ -35,6 +72,53 @@ namespace Speedometer
                     return true;
 
                 if (MiniMenu.IsOpen)
+                    return true;
+
+                if (Options.IsVisible || BlueprintsPanel.IsOpen || Feedback.IsOpen)
+                    return true;
+
+                if (InteriorDesignerUI.IsOpen || PurchaseUI.IsPanelOpen || PurchaseVehicleUI.IsPanelOpen)
+                    return true;
+
+                if (PlayerActivityUI.IsPanelOpen)
+                    return true;
+
+                if (BuildingPreview.isPreviewing)
+                    return true;
+
+                if (HudConfirm.isOpen)
+                    return true;
+
+                if (InstanceBehavior<UIs>.IsInitialized)
+                {
+                    var uis = InstanceBehavior<UIs>.Instance;
+                    var hud = uis?.playerHUD;
+                    if (hud != null)
+                    {
+                        if (hud.dialogUI.isPanelOpen || hud.manageCargoUI.isPanelOpen || hud.jobOfferPanel.isPanelOpen)
+                            return true;
+
+                        if (hud.purchaseUI.isDoingPurchase)
+                            return true;
+                    }
+
+                    if (uis.notificationsListUI != null && uis.notificationsListUI.isVisible)
+                        return true;
+                }
+            }
+            catch
+            {
+                return true;
+            }
+
+            return false;
+        }
+
+        internal static bool IsInsideInterior()
+        {
+            try
+            {
+                if (BuildingManager.IsInsideBuilding)
                     return true;
             }
             catch
@@ -81,21 +165,6 @@ namespace Speedometer
             }
 
             return true;
-        }
-
-        private static bool IsInsideInterior()
-        {
-            try
-            {
-                if (BuildingManager.IsInsideBuilding)
-                    return true;
-            }
-            catch
-            {
-                return true;
-            }
-
-            return false;
         }
 
         private static bool IsSceneLoading()

@@ -21,6 +21,7 @@ namespace Speedometer
         private static float _lastScale = float.NaN;
         private static float _lastOffsetX = float.NaN;
         private static float _lastOffsetY = float.NaN;
+        private static int _lastScreenWidth;
         private static bool _lastVisible;
 
         internal static void EnsureCreated()
@@ -128,6 +129,7 @@ namespace Speedometer
             _lastScale = float.NaN;
             _lastOffsetX = float.NaN;
             _lastOffsetY = float.NaN;
+            _lastScreenWidth = 0;
             _lastVisible = false;
         }
 
@@ -139,15 +141,18 @@ namespace Speedometer
             var scale = SpeedometerConfig.HudScale;
             var offsetX = SpeedometerConfig.OffsetX;
             var offsetY = SpeedometerConfig.OffsetY;
+            var screenWidth = Screen.width;
 
-            if (Mathf.Approximately(scale, _lastScale) &&
-                Mathf.Approximately(offsetX, _lastOffsetX) &&
-                Mathf.Approximately(offsetY, _lastOffsetY))
+            if (Mathf.Approximately(scale, _lastScale)
+                && Mathf.Approximately(offsetX, _lastOffsetX)
+                && Mathf.Approximately(offsetY, _lastOffsetY)
+                && screenWidth == _lastScreenWidth)
                 return;
 
             _lastScale = scale;
             _lastOffsetX = offsetX;
             _lastOffsetY = offsetY;
+            _lastScreenWidth = screenWidth;
 
             _panelRect.localScale = Vector3.one * scale;
             _panelRect.anchoredPosition = new Vector2(-offsetX, offsetY);

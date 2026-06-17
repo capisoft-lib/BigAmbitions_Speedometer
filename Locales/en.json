@@ -7,5 +7,10 @@
   "speedometer_options_car": "Show in car (outdoor map only)",
   "speedometer_options_scale": "HUD size (%)",
   "speedometer_options_offset_x": "Offset from right edge",
-  "speedometer_options_offset_y": "Offset from bottom edge"
+  "speedometer_options_offset_y": "Offset from bottom edge",
+  "speedometer_options_tachometer": "Show tachometer (RPM dial, left)",
+  "speedometer_options_vehicle_wear": "Vehicle wear (1% damage per km driven)",
+  "speedometer_options_offset_left_x": "Offset from left edge",
+  "speedometer_options_manual_shifting": "Manual shifting",
+  "speedometer_options_blocking_gear": "Blocking gear (hold to keep gear)"
 }

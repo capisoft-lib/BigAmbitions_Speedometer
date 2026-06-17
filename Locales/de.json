@@ -7,5 +7,9 @@
   "speedometer_options_car": "Im Auto anzeigen (nur Außenkarte)",
   "speedometer_options_scale": "HUD-Größe (%)",
   "speedometer_options_offset_x": "Abstand vom rechten Rand",
-  "speedometer_options_offset_y": "Abstand vom unteren Rand"
+  "speedometer_options_offset_y": "Abstand vom unteren Rand",
+  "speedometer_options_tachometer": "Drehzahlmesser anzeigen (RPM-Zifferblatt, links)",
+  "speedometer_options_offset_left_x": "Abstand vom linken Rand",
+  "speedometer_options_manual_shifting": "Manuelles Schalten",
+  "speedometer_options_blocking_gear": "Blockierender Gang (Gang halten)"
 }

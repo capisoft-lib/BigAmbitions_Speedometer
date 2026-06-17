@@ -7,5 +7,9 @@
   "speedometer_options_car": "Показывать в машине (только внешняя карта)",
   "speedometer_options_scale": "Размер HUD (%)",
   "speedometer_options_offset_x": "Смещение от правого края",
-  "speedometer_options_offset_y": "Смещение от нижнего края"
+  "speedometer_options_offset_y": "Смещение от нижнего края",
+  "speedometer_options_tachometer": "Show tachometer (RPM dial, left)",
+  "speedometer_options_offset_left_x": "Offset from left edge",
+  "speedometer_options_manual_shifting": "Manual shifting",
+  "speedometer_options_blocking_gear": "Blocking gear (hold to keep gear)"
 }

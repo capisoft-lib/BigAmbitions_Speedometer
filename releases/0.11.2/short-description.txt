@@ -1,0 +1,1 @@
+Speedometer: analog instrument cluster or numeric HUD — speed, tach, fuel, engine warning, per-vehicle mileage, optional wear (1%/km). km/h or mph. Requires LIB BA Player Location. 22 languages. EA 0.11.

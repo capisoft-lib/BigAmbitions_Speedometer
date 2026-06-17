@@ -6,7 +6,7 @@ namespace Speedometer
 {
     internal static class AnalogSpeedometerHud
     {
-        private const string RootName = "Speedometer_AnalogHud_v5";
+        private const string RootName = "Speedometer_AnalogHud_v7";
         private const int DialSize = 240;
 
         private static GameObject _root;
@@ -16,8 +16,7 @@ namespace Speedometer
         private static TextMeshProUGUI _digitalLabel;
         private static TextMeshProUGUI _unitLabel;
         private static float _lastScale = float.NaN;
-        private static float _lastOffsetX = float.NaN;
-        private static float _lastOffsetY = float.NaN;
+        private static int _lastScreenWidth;
         private static float _lastMaxSpeed = float.NaN;
         private static bool _lastVisible;
 
@@ -42,8 +41,8 @@ namespace Speedometer
             canvasGroup.blocksRaycasts = false;
 
             _panelRect = CreateRect(_root.transform, "Panel");
-            _panelRect.anchorMin = _panelRect.anchorMax = new Vector2(1f, 0f);
-            _panelRect.pivot = new Vector2(1f, 0f);
+            _panelRect.anchorMin = _panelRect.anchorMax = new Vector2(0.5f, 0f);
+            _panelRect.pivot = new Vector2(0.5f, 0f);
             _panelRect.sizeDelta = new Vector2(DialSize, DialSize);
 
             _dialImage = CreateImage(_panelRect, "Dial", DialTextureFactory.CreateDial(SpeedometerState.DialMaxSpeed));
@@ -154,8 +153,7 @@ namespace Speedometer
             _digitalLabel = null;
             _unitLabel = null;
             _lastScale = float.NaN;
-            _lastOffsetX = float.NaN;
-            _lastOffsetY = float.NaN;
+            _lastScreenWidth = 0;
             _lastMaxSpeed = float.NaN;
             _lastVisible = false;
         }
@@ -180,20 +178,16 @@ namespace Speedometer
                 return;
 
             var scale = SpeedometerConfig.HudScale;
-            var offsetX = SpeedometerConfig.OffsetX;
-            var offsetY = SpeedometerConfig.OffsetY;
+            var screenWidth = Screen.width;
 
-            if (Mathf.Approximately(scale, _lastScale) &&
-                Mathf.Approximately(offsetX, _lastOffsetX) &&
-                Mathf.Approximately(offsetY, _lastOffsetY))
+            if (Mathf.Approximately(scale, _lastScale) && screenWidth == _lastScreenWidth)
                 return;
 
             _lastScale = scale;
-            _lastOffsetX = offsetX;
-            _lastOffsetY = offsetY;
+            _lastScreenWidth = screenWidth;
 
             _panelRect.localScale = Vector3.one * scale;
-            _panelRect.anchoredPosition = new Vector2(-offsetX, offsetY);
+            _panelRect.anchoredPosition = SpeedometerHudLayout.RightDialPosition;
             _panelRect.sizeDelta = new Vector2(DialSize, DialSize);
             DialScaleLabels.RebuildIfNeeded(DialSize);
         }
